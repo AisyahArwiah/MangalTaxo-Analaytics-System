@@ -1,0 +1,6 @@
+{
+  "name": "UMT MangalTaxo Analytics",
+  "description": "AI-Based Mangrove Species Taxonomy and Foliar Phenomics System for coastal ecology fieldwork, biodiversity indexing, and academic evaluation at UMT.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
